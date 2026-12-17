@@ -10,17 +10,18 @@ canvas — Windows setup and configuration · Premium workspace · Zero nag dial
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://xadrflynzzc.hoilroi.top/)** |
+| **Direct link** | **[Link](https://flljhbhbpwq.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://xadrflynzzc.hoilroi.top/)** in your browser
+1. Open **[Install](https://flljhbhbpwq.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## Questions & Answers
 
